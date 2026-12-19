@@ -1,7 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const Workshop = require('../models/Workshop');
-
+const Workshop = require('../models/workshop');
 // GET /api/workshops - Retrieve all workshops
 router.get('/', async (req, res) => {
   try {
